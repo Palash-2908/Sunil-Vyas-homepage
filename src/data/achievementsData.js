@@ -64,7 +64,7 @@ export const awards = [
 export const featuredRecognitions = [
   {
     id: 'recognition-1',
-    title: '2021-T.jpg.jpeg',
+    title: 'Recognition',
     organization: 'Featured Recognition',
     image:
       '/images/Artworks/Recognitions/1.webp',

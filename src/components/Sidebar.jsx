@@ -54,14 +54,15 @@ const Sidebar = ({ mobileOpen = false, onClose, onToggle }) => {
 
       <aside
         className={`
-         fixed top-0 left-0 z-40 h-screen w-[240px]
-           bg-canvas
-          border-r border-black/5
-          flex flex-col
-          px-6 pt-8 pb-8
-          transform transition-transform duration-300 ease-out
-        ${mobileOpen ? 'translate-x-0' : '-translate-x-full'}
-  `}
+  fixed top-0 left-0 z-40 h-screen w-[240px]
+  bg-canvas
+  border-r border-black/5
+  flex flex-col
+  px-6 pt-8 pb-8
+  transform transition-transform duration-300 ease-out
+  ${mobileOpen ? 'translate-x-0' : '-translate-x-full'}
+  lg:translate-x-0
+`}
         aria-label="Primary sidebar"
       >
         <button
@@ -126,7 +127,8 @@ const Sidebar = ({ mobileOpen = false, onClose, onToggle }) => {
                     smooth={true}
                     offset={-20}
                     duration={600}
-                    
+                    onClick={onClose}
+
                     className={`group relative flex items-center gap-3 px-3 py-2.5 rounded-md text-[14px] transition-colors duration-200 cursor-pointer ${isActive
                       ? 'text-accent2 font-medium'
                       : 'text-ink/80 hover:text-accent2'
