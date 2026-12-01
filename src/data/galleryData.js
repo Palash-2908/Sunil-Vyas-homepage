@@ -10,7 +10,7 @@ const galleryCategories = [
       {
         id: 'wsa-1',
         title: 'CM Dr. Mohan Yadav',
-        image: '/images/Artworks/Wooden Scrap Art/CMWodden.webp',
+        image: '/images/Artworks/Wooden Scrap Art/CMWooden.webp',
         alt: 'Wooden scrap artwork by Sunil Vyas',
       },
       {
@@ -112,25 +112,25 @@ const galleryCategories = [
       {
         id: 'ta-1',
         title: 'Dr. Bheem Rao Ambedkar',
-        image: '/images/Artworks/Textile Art/DrAmbedkardenim.webp',
+        image: '/images/Artworks/Denim Art/DrAmbedkardenim.webp',
         alt: 'Textile artwork by Sunil Vyas',
       },
       {
         id: 'ta-2',
         title: 'Textile Artwork 3',
-        image: '/images/Artworks/Textile Art/HARSHITA SINGH.jpg.webp',
+        image: '/images/Artworks/Denim Art/HarshitaSingh.jpeg',
         alt: 'Textile artwork by Sunil Vyas',
       },
       {
         id: 'ta-3',
         title: 'Textile Artwork 4',
-        image: '/images/Artworks/Textile Art/DenimArt.jpeg',
+        image: '/images/Artworks/Denim Art/DenimArt.jpeg',
         alt: 'Textile artwork by Sunil Vyas',
       },
       {
         id: 'ta-4',
         title: 'Horse',
-        image: '/images/Artworks/Textile Art/Horse.webp',
+        image: '/images/Artworks/Denim Art/Horse.webp',
         alt: 'Textile artwork by Sunil Vyas',
       },
     ],
@@ -146,25 +146,25 @@ const galleryCategories = [
       {
         id: 'ta-1',
         title: 'Rani AhilyaBai Holker',
-        image: '/images/Artworks/Fabric Art/AhilyaFabric.webp',
+        image: '/images/Artworks/Jute Art/AhilyaFabric.webp',
         alt: 'Textile artwork by Sunil Vyas',
       },
       {
         id: 'ta-2',
         title: 'Ex CM Shivraj Singh Chouhan',
-        image: '/images/Artworks/Fabric Art/CM2.jpeg',
+        image: '/images/Artworks/Jute Art/CM2.webp',
         alt: 'Textile artwork by Sunil Vyas',
       },
       {
         id: 'ta-3',
         title: 'Mahatma Gandhi',
-        image: '/images/Artworks/Fabric Art/Gandhi3.jpeg',
+        image: '/images/Artworks/Jute Art/Gandhi3.webp',
         alt: 'Textile artwork by Sunil Vyas',
       },
       {
         id: 'ta-4',
         title: 'Rajwada',
-        image: '/images/Artworks/Fabric Art/Rajwada.jpeg',
+        image: '/images/Artworks/Jute Art/Rajwada.webp',
         alt: 'Textile artwork by Sunil Vyas',
       },
     ],
@@ -332,7 +332,7 @@ const galleryCategories = [
     {
       id: 'nail-1',
       title: 'Veer Savarkar',
-      image: '/images/Artworks/Nail Art/TA2.jpeg',
+      image: '/images/Artworks/Nail Art/TA2.webp',
       alt: 'Nail art by Sunil Vyas',
     },
     {
@@ -365,19 +365,19 @@ const galleryCategories = [
     {
       id: 'plastic-2',
       title: 'Plastic Artwork 2',
-      image: '/images/Artworks/Plastic Art/PlasticGandhi.jpeg',
+      image: '/images/Artworks/Plastic Art/PlasticGandhi.webp',
       alt: 'Plastic artwork by Sunil Vyas',
     },
     {
       id: 'plastic-3',
       title: 'Plastic Artwork 2',
-      image: '/images/Artworks/Plastic Art/Dandi Yatra.jpeg',
+      image: '/images/Artworks/Plastic Art/Dandi Yatra.webp',
       alt: 'Plastic artwork by Sunil Vyas',
     },
     {
       id: 'plastic-4',
       title: 'Plastic Artwork 2',
-      image: '/images/Artworks/Plastic Art/LataMangeshkar.jpeg',
+      image: '/images/Artworks/Plastic Art/LataMangeshkar.webp',
       alt: 'Plastic artwork by Sunil Vyas',
     },
   ],
@@ -410,7 +410,7 @@ const galleryCategories = [
     {
       id: 'wrapper-4',
       title: 'Waste Wrapper Artwork 4',
-      image: '/images/Artworks/Waste Wrapper Art/Scene1.jpeg',
+      image: '/images/Artworks/Waste Wrapper Art/Scene1.webp',
       alt: 'Waste wrapper artwork by Sunil Vyas',
     },
     {

@@ -1,27 +1,31 @@
 const imageDimensions = {
   "/images/Artworks/Contemporary Art/CM-MohanYadav.webp": {
-    "width": 583,
-    "height": 700
+    "width": 907,
+    "height": 1087
   },
   "/images/Artworks/Contemporary Art/Eichor2.webp": {
     "width": 700,
     "height": 525
   },
+  "/images/Artworks/Contemporary Art/IMG_3477.JPG.webp": {
+    "width": 2390,
+    "height": 3629
+  },
   "/images/Artworks/Contemporary Art/president.webp": {
-    "width": 419,
-    "height": 600
+    "width": 1049,
+    "height": 1500
   },
   "/images/Artworks/Contemporary Art/Radhakrishna.webp": {
-    "width": 667,
-    "height": 600
+    "width": 1323,
+    "height": 1189
   },
   "/images/Artworks/Contemporary Art/SBIGandhi.webp": {
-    "width": 525,
-    "height": 700
+    "width": 960,
+    "height": 1280
   },
   "/images/Artworks/Contemporary Art/SCBose.webp": {
-    "width": 450,
-    "height": 600
+    "width": 960,
+    "height": 1280
   },
   "/images/Artworks/Contemporary Art/Shivrajsingh.webp": {
     "width": 563,
@@ -31,37 +35,53 @@ const imageDimensions = {
     "width": 362,
     "height": 600
   },
-  "/images/Artworks/Fabric Art/AhilyaFabric.webp": {
-    "width": 436,
-    "height": 700
+  "/images/Artworks/Denim Art/DenimArt.jpeg": {
+    "width": 1270,
+    "height": 1599
   },
-  "/images/Artworks/Fabric Art/CM2.jpeg": {
+  "/images/Artworks/Denim Art/DrAmbedkardenim.webp": {
+    "width": 896,
+    "height": 1200
+  },
+  "/images/Artworks/Denim Art/HarshitaSingh.jpeg": {
+    "width": 847,
+    "height": 1109
+  },
+  "/images/Artworks/Denim Art/Horse.webp": {
+    "width": 848,
+    "height": 1264
+  },
+  "/images/Artworks/Jute Art/AhilyaFabric.webp": {
+    "width": 1024,
+    "height": 1480
+  },
+  "/images/Artworks/Jute Art/CM2.webp": {
     "width": 1080,
     "height": 1080
   },
-  "/images/Artworks/Fabric Art/Gandhi3.jpeg": {
-    "width": 835,
-    "height": 1124
+  "/images/Artworks/Jute Art/Gandhi3.webp": {
+    "width": 1027,
+    "height": 1531
   },
-  "/images/Artworks/Fabric Art/Rajwada.jpeg": {
-    "width": 1280,
-    "height": 950
+  "/images/Artworks/Jute Art/Rajwada.webp": {
+    "width": 1485,
+    "height": 1112
   },
-  "/images/Artworks/Fabric Art/WhatsApp Image 2026-09-07 at 5.16.03 PM (2).jpeg": {
+  "/images/Artworks/Jute Art/WhatsApp Image 2026-09-07 at 5.16.03 PM (2).jpeg": {
     "width": 1600,
     "height": 1236
   },
   "/images/Artworks/Nail Art/GandhiNA.webp": {
-    "width": 444,
-    "height": 700
+    "width": 1848,
+    "height": 2302
   },
   "/images/Artworks/Nail Art/SwamiVivek.webp": {
-    "width": 450,
-    "height": 600
+    "width": 1168,
+    "height": 2650
   },
-  "/images/Artworks/Nail Art/TA2.jpeg": {
-    "width": 774,
-    "height": 1280
+  "/images/Artworks/Nail Art/TA2.webp": {
+    "width": 976,
+    "height": 1612
   },
   "/images/Artworks/News Mentions/2019- bhaskar.jpg.webp": {
     "width": 380,
@@ -236,20 +256,24 @@ const imageDimensions = {
     "height": 600
   },
   "/images/Artworks/Plastic Art/Clean.webp": {
-    "width": 473,
-    "height": 700
+    "width": 864,
+    "height": 1280
   },
-  "/images/Artworks/Plastic Art/Dandi Yatra.jpeg": {
-    "width": 1600,
-    "height": 1200
+  "/images/Artworks/Plastic Art/Dandi Yatra.webp": {
+    "width": 1080,
+    "height": 608
   },
-  "/images/Artworks/Plastic Art/LataMangeshkar.jpeg": {
-    "width": 1280,
-    "height": 960
+  "/images/Artworks/Plastic Art/IMG_3507.JPG.jpeg": {
+    "width": 1080,
+    "height": 1440
   },
-  "/images/Artworks/Plastic Art/PlasticGandhi.jpeg": {
-    "width": 464,
-    "height": 869
+  "/images/Artworks/Plastic Art/LataMangeshkar.webp": {
+    "width": 1424,
+    "height": 1041
+  },
+  "/images/Artworks/Plastic Art/PlasticGandhi.webp": {
+    "width": 1080,
+    "height": 1182
   },
   "/images/Artworks/Plastic Art/WhatsApp Image 2026-09-07 at 5.16.04 PM (1).jpeg": {
     "width": 1600,
@@ -363,22 +387,6 @@ const imageDimensions = {
     "width": 700,
     "height": 394
   },
-  "/images/Artworks/Textile Art/DenimArt.jpeg": {
-    "width": 1270,
-    "height": 1599
-  },
-  "/images/Artworks/Textile Art/DrAmbedkardenim.webp": {
-    "width": 442,
-    "height": 600
-  },
-  "/images/Artworks/Textile Art/HARSHITA SINGH.jpg.webp": {
-    "width": 540,
-    "height": 700
-  },
-  "/images/Artworks/Textile Art/Horse.webp": {
-    "width": 462,
-    "height": 700
-  },
   "/images/Artworks/Waste Wrapper Art/Cleaning.jpeg": {
     "width": 540,
     "height": 553
@@ -388,104 +396,108 @@ const imageDimensions = {
     "height": 700
   },
   "/images/Artworks/Waste Wrapper Art/Gandhi2.webp": {
-    "width": 525,
-    "height": 700
+    "width": 829,
+    "height": 1345
   },
   "/images/Artworks/Waste Wrapper Art/ModiTiger.webp": {
-    "width": 565,
-    "height": 700
+    "width": 1034,
+    "height": 1280
   },
   "/images/Artworks/Waste Wrapper Art/PC1.webp": {
     "width": 669,
     "height": 600
   },
   "/images/Artworks/Waste Wrapper Art/PC2.webp": {
-    "width": 523,
-    "height": 700
+    "width": 933,
+    "height": 1266
   },
-  "/images/Artworks/Waste Wrapper Art/Scene1.jpeg": {
-    "width": 959,
-    "height": 1280
+  "/images/Artworks/Waste Wrapper Art/Scene1.webp": {
+    "width": 1099,
+    "height": 1600
   },
   "/images/Artworks/Waste Wrapper Art/Woman.webp": {
-    "width": 600,
-    "height": 670
+    "width": 1160,
+    "height": 1355
   },
   "/images/Artworks/Waste Wrapper Art/WSA1.webp": {
-    "width": 435,
-    "height": 700
+    "width": 866,
+    "height": 1356
   },
   "/images/Artworks/Wooden Scrap Art/AhilyaBai.webp": {
     "width": 471,
     "height": 700
   },
-  "/images/Artworks/Wooden Scrap Art/CMWodden.webp": {
-    "width": 450,
-    "height": 600
+  "/images/Artworks/Wooden Scrap Art/CMWooden.webp": {
+    "width": 1073,
+    "height": 1405
   },
   "/images/Artworks/Wooden Scrap Art/dalai laama.jpg.webp": {
-    "width": 430,
-    "height": 600
+    "width": 1062,
+    "height": 1482
   },
   "/images/Artworks/Wooden Scrap Art/Dalai-lama2.jpeg": {
     "width": 1058,
     "height": 1349
+  },
+  "/images/Artworks/Wooden Scrap Art/IMG_3529.JPG.webp": {
+    "width": 2729,
+    "height": 3207
   },
   "/images/Artworks/Wooden Scrap Art/manish singh.jpg.webp": {
     "width": 366,
     "height": 600
   },
   "/images/Artworks/Wooden Scrap Art/model-scrap.jpg.webp": {
-    "width": 600,
-    "height": 599
+    "width": 1080,
+    "height": 1080
   },
   "/images/Artworks/Wooden Scrap Art/modi.jpg.webp": {
-    "width": 564,
-    "height": 600
+    "width": 1073,
+    "height": 1466
   },
   "/images/Artworks/Wooden Scrap Art/Mohan Bhagvat.jpeg": {
     "width": 1098,
     "height": 1280
   },
   "/images/Artworks/Wooden Scrap Art/ravindra.jpg.webp": {
-    "width": 563,
-    "height": 600
+    "width": 1080,
+    "height": 1152
   },
   "/images/Artworks/Wooden Scrap Art/rssguru.webp": {
-    "width": 569,
-    "height": 700
+    "width": 1080,
+    "height": 1328
   },
   "/images/Artworks/Wooden Scrap Art/Sachiv.webp": {
-    "width": 525,
-    "height": 600
+    "width": 1080,
+    "height": 1235
   },
   "/images/Artworks/Wooden Scrap Art/Sachiv2.webp": {
-    "width": 527,
-    "height": 600
+    "width": 1080,
+    "height": 1230
   },
   "/images/Artworks/Wooden Scrap Art/Sachiv3.webp": {
-    "width": 565,
-    "height": 600
+    "width": 1080,
+    "height": 1147
   },
   "/images/Artworks/Wooden Scrap Art/Sachiv4.webp": {
-    "width": 509,
-    "height": 600
+    "width": 1080,
+    "height": 1274
   },
   "/images/Artworks/Wooden Scrap Art/wodengandhi.webp": {
     "width": 463,
     "height": 600
   },
   "/images/Artworks/Wooden Scrap Art/Wooden2.webp": {
-    "width": 534,
-    "height": 700
+    "width": 1070,
+    "height": 1470
   },
   "/images/Artworks/Wooden Scrap Art/wooden3.jpeg": {
     "width": 932,
     "height": 1204
   },
   "/images/Artworks/Wooden Scrap Art/Wooden4.webp": {
-    "width": 570,
-    "height": 700
+    "width": 1080,
+    "height": 1326
   }
 };
 
