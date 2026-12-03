@@ -27,17 +27,17 @@ const artworkSlides = [
     artworks: [
       {
         id: 4,
-        image: "/images/Artworks/Textile Art/DrAmbedkardenim.webp",
+        image: "/images/Artworks/Denim Art/DrAmbedkardenim.webp",
         alt: "Painting 1",
       },
       {
         id: 5,
-        image: "/images/Artworks/Textile Art/Horse.webp",
+        image: "/images/Artworks/Denim Art/Horse.webp",
         alt: "Painting 2",
       },
       {
         id: 6,
-        image: "/images/Artworks/Textile Art/HARSHITA SINGH.jpg.webp",
+        image: "/images/Artworks/Denim Art/HarshitaSingh.jpeg",
         alt: "Painting 3",
       },
     ],
