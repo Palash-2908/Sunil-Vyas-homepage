@@ -4,6 +4,7 @@ import { Pagination, Autoplay, Keyboard } from "swiper/modules";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import { motion, AnimatePresence } from "framer-motion";
 import artworks from "../data/artworks";
+import { artworkProtectionProps } from "../lib/utils";
 
 import "swiper/css";
 import "swiper/css/pagination";
@@ -102,6 +103,8 @@ const ArtworkSlider = ({ onCategoryChange }) => {
                   <img
                     src={art.image}
                     alt={art.alt}
+                    className="artwork-protected"
+                    {...artworkProtectionProps}
                     loading={
                       slideIndex === 0 && artIndex < 3
                         ? "eager"

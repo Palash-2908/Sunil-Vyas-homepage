@@ -1,5 +1,6 @@
 import React from 'react';
 import { Expand } from 'lucide-react';
+import { artworkProtectionProps } from '../../lib/utils';
 
 const ArtworkCard = ({
   artwork,
@@ -27,20 +28,24 @@ const ArtworkCard = ({
         }
         transition-all
         duration-300
+        artwork-protected
       `}
       style={frameStyle}
       onClick={() => onClick(artwork)}
+      onContextMenu={artworkProtectionProps.onContextMenu}
     >
       <img
         src={artwork.image}
         alt={artwork.alt}
         loading="lazy"
         decoding="async"
+        {...artworkProtectionProps}
         className={`
           h-full
           w-full
           ${juteLayout ? 'object-cover' : 'object-contain'}
           block
+          artwork-protected
         `}
       />
 

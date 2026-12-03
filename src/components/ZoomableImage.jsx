@@ -1,4 +1,5 @@
 import React, { useRef, useState } from 'react';
+import { artworkProtectionProps } from '../lib/utils';
 
 const ZoomableImage = ({
   src,
@@ -118,7 +119,7 @@ const ZoomableImage = ({
       <img
         src={src}
         alt={alt}
-        draggable={false}
+        {...artworkProtectionProps}
         onClick={handleImageClick}
         onDoubleClick={handleDoubleClick}
         onMouseDown={handleMouseDown}
@@ -127,6 +128,7 @@ const ZoomableImage = ({
           max-h-full
           object-contain
           select-none
+          artwork-protected
           transition-transform
           duration-200
           ease-out

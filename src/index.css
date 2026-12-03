@@ -44,3 +44,10 @@ code {
   * { @apply border-border; }
   body { @apply bg-canvas text-ink; }
 }
+
+.artwork-protected {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+}
