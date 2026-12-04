@@ -9,95 +9,110 @@ const galleryCategories = [
     artworks: [
       {
         id: 'wsa-1',
-        title: 'CM Dr. Mohan Yadav',
+        title: 'Leadership in Wood',
         image: '/images/Artworks/Wooden Scrap Art/CMWooden.webp',
         alt: 'Wooden scrap artwork by Sunil Vyas',
+        description: " A portrait crafted from discarded wood honouring leadership and vision. ",
 
       },
       {
         id: 'wsa-2',
-        title: 'PMO Narendra Modi',
+        title: 'Vision of Leader',
         image: '/images/Artworks/Wooden Scrap Art/modi.jpg.webp',
         alt: 'Wooden scrap artwork by Sunil Vyas',
+        description: "A wooden tribute to leadership, determination and progress.",
       },
-      
+
       {
         id: 'wsa-4',
-        title: 'Wooden Scrap Artwork 1',
+        title: 'The Face of Administration',
         image: '/images/Artworks/Wooden Scrap Art/Sachiv.webp',
         alt: 'Wooden scrap artwork by Sunil Vyas',
+        description: "A portrait celebrating dedication to public service.",
       },
       {
         id: 'wsa-5',
-        title: 'Wooden Scrap Artwork 2',
+        title: 'The Face of Administration',
         image: '/images/Artworks/Wooden Scrap Art/Sachiv2.webp',
         alt: 'Wooden scrap artwork by Sunil Vyas',
+        description: "A expensive portrait brought to life through reclaimed wood.",
       },
       {
         id: 'wsa-3',
-        title: 'Wooden Scrap Artwork 5',
+        title: 'The Face of Peace - Dalai Lama',
         image: '/images/Artworks/Wooden Scrap Art/dalai laama.jpg.webp',
         alt: 'Wooden scrap artwork by Sunil Vyas',
+        description: "A wooden tribute to compassion, wisdom and humaity.",
       },
       {
         id: 'wsa-6',
-        title: 'Wooden Scrap Artwork 3',
+        title: 'The Face of Administration',
         image: '/images/Artworks/Wooden Scrap Art/Sachiv3.webp',
         alt: 'Wooden scrap artwork by Sunil Vyas',
+        description: "Crafted from wood scraps, symbolising commitment and responsibility.",
       },
       {
         id: 'wsa-6',
-        title: 'Wooden Scrap Artwork 3',
+        title: 'A Guiding Presense - Dr. Mohan Bhagwat(RSS)',
         image: '/images/Artworks/Wooden Scrap Art/Mohan Bhagvat.jpeg',
         alt: 'Wooden scrap artwork by Sunil Vyas',
+        description: "A portrait reflecting leadership, values and dedication.",
       },
       {
         id: 'wsa-7',
-        title: 'Wooden Scrap Artwork 7',
+        title: 'The Ideological Presense - M.S. Golwalkar(Guruji)',
         image: '/images/Artworks/Wooden Scrap Art/rssguru.webp',
         alt: 'Wooden scrap artwork by Sunil Vyas',
+        description: "A Tribute to prominent thinker and organisational leader.",
       },
       {
         id: 'wsa-8',
-        title: 'Wooden Scrap Artwork 8',
+        title: 'The Spirit of Governence - IAS Manish Singh',
         image: '/images/Artworks/Wooden Scrap Art/manish singh.jpg.webp',
         alt: 'Wooden scrap artwork by Sunil Vyas',
+        description: "A wooden portrait celebrating administration and public service.",
       },
       {
         id: 'wsa-9',
-        title: 'Wooden Scrap Artwork 10',
+        title: 'The Poet of Humanity',
         image: '/images/Artworks/Wooden Scrap Art/ravindra.jpg.webp',
         alt: 'Wooden scrap artwork by Sunil Vyas',
+        description: "A tribute to literary brilliance and timeless wisdom.",
       },
       {
         id: 'wsa-10',
-        title: 'Wooden Scrap Artwork 9',
+        title: 'Wooden Expressions',
         image: '/images/Artworks/Wooden Scrap Art/model-scrap.jpg.webp',
         alt: 'Wooden scrap artwork by Sunil Vyas',
+        description: "An abstract exploration of creativity through reclaimed woods.",
       },
       {
         id: 'wsa-11',
-        title: 'Wooden Scrap Artwork 9',
+        title: "The Founder's Vision - Dr. K.B.Hedgewar",
         image: '/images/Artworks/Wooden Scrap Art/Wooden4.webp',
         alt: 'Wooden scrap artwork by Sunil Vyas',
+        description: "A portrait honouring the founder of RSS.",
       },
       {
         id: 'wsa-13',
-        title: 'Wooden Scrap Artwork 9',
+        title: 'Beyond Boundries' ,
         image: '/images/Artworks/Wooden Scrap Art/Wooden2.webp',
         alt: 'Wooden scrap artwork by Sunil Vyas',
+        description: "A unique expression of imagination through discarded wood.",
       },
       {
         id: 'wsa-14',
-        title: 'Wooden Scrap Artwork 9',
+        title: 'The Queen of Grace',
         image: '/images/Artworks/Wooden Scrap Art/AhilyaBai.webp',
         alt: 'Wooden scrap artwork by Sunil Vyas',
+        description: "A tribute to courage, wisdom and visionary leadership.",
       },
       {
         id: 'wsa-15',
-        title: 'Wooden Scrap Artwork 9',
+        title: 'Portrait of Dedication',
         image: '/images/Artworks/Wooden Scrap Art/Sachiv4.webp',
         alt: 'Wooden scrap artwork by Sunil Vyas',
+        description: "A distinctive wooden artwork celebrating commitment and service.",
       },
     ],
   },
@@ -112,27 +127,31 @@ const galleryCategories = [
     artworks: [
       {
         id: 'ta-1',
-        title: 'Dr. Bheem Rao Ambedkar',
+        title: 'Dr.B.R Ambedkar - Beyond Boundries',
         image: '/images/Artworks/Denim Art/DrAmbedkardenim.webp',
         alt: 'Textile artwork by Sunil Vyas',
+        description: "A creative portrait made from recycled denim, honouring his legacy of equality and justice.",
       },
       {
         id: 'ta-2',
-        title: 'Textile Artwork 3',
+        title: 'IAS Harshita Singh',
         image: '/images/Artworks/Denim Art/HarshitaSingh.jpeg',
         alt: 'Textile artwork by Sunil Vyas',
+        description: "A creative portrait honouring her dedication, leadership and service.",
       },
       {
         id: 'ta-3',
-        title: 'Textile Artwork 4',
+        title: 'Konark Sun Temple - Timeless Heritage',
         image: '/images/Artworks/Denim Art/DenimArt.jpeg',
         alt: 'Textile artwork by Sunil Vyas',
+        description: "A beautiful artwork celebrating India's ancient architecture and heritage.",
       },
       {
         id: 'ta-4',
-        title: 'Horse',
+        title: 'Spirit of The Horse',
         image: '/images/Artworks/Denim Art/Horse.webp',
         alt: 'Textile artwork by Sunil Vyas',
+        description: "A creative artwork capturing the beauty, strength and grace of a horse.",
       },
     ],
   },
@@ -146,27 +165,31 @@ const galleryCategories = [
     artworks: [
       {
         id: 'ta-1',
-        title: 'Rani AhilyaBai Holker',
+        title: 'The Queen of Legacy - AhilyaBai Holker',
         image: '/images/Artworks/Jute Art/AhilyaFabric.webp',
         alt: 'Textile artwork by Sunil Vyas',
+        description: "A tribute to the visionary ruler, crafted from discarded jute bags.",
       },
       {
         id: 'ta-2',
-        title: 'Ex CM Shivraj Singh Chouhan',
+        title: 'A Portrait of Leadership',
         image: '/images/Artworks/Jute Art/CM2.webp',
         alt: 'Textile artwork by Sunil Vyas',
+        description: "A portrait of Shivraj Shigh Chouhan, celebrating his leadership through recycled jute.",
       },
       {
         id: 'ta-3',
-        title: 'Mahatma Gandhi',
+        title: 'The Face os Simplicity',
         image: '/images/Artworks/Jute Art/Gandhi3.webp',
         alt: 'Textile artwork by Sunil Vyas',
+        description: "Gandhi's timeless presence recreated using waste materials.",
       },
       {
         id: 'ta-4',
-        title: 'Rajwada',
+        title: 'Heritage in Fragments - Rajwada',
         image: '/images/Artworks/Jute Art/Rajwada.webp',
         alt: 'Textile artwork by Sunil Vyas',
+        description: "Indore's iconic heritage brought to life through recycled scraps.",
       },
     ],
   },
@@ -227,7 +250,7 @@ const galleryCategories = [
         image: '/images/Artworks/Paper Cutting Art/PC6.jpeg',
         alt: 'Paper cutting artwork by Sunil Vyas',
       },
-      
+
       {
         id: 'pca-3',
         title: 'Paper Cutting Artwork 3',
@@ -252,7 +275,7 @@ const galleryCategories = [
         image: '/images/Artworks/Paper Cutting Art/Kid.webp',
         alt: 'Paper cutting artwork by Sunil Vyas',
       },
-      
+
       {
         id: 'pca-8',
         title: 'Paper Cutting Artwork 8',
@@ -277,7 +300,7 @@ const galleryCategories = [
         image: '/images/Artworks/Paper Cutting Art/woman.jpeg',
         alt: 'Paper cutting artwork by Sunil Vyas',
       },
-      
+
       {
         id: 'pca-15',
         title: 'Paper Cutting Artwork 9',
@@ -308,7 +331,7 @@ const galleryCategories = [
         image: '/images/Artworks/Paper Cutting Art/Scenery.jpeg',
         alt: 'Paper cutting artwork by Sunil Vyas',
       },
-      
+
       {
         id: 'pca-23',
         title: 'Paper Cutting Artwork 9',
@@ -324,128 +347,135 @@ const galleryCategories = [
     ],
   },
   {
-  id: 'nail-art',
-  slug: 'nail-art',
-  label: 'Nail Art',
-  description:
-    'Intricate artworks created using nails, exploring detail, texture, patterns, and portraiture through a distinctive handmade technique.',
-  artworks: [
-    {
-      id: 'nail-1',
-      title: 'Veer Savarkar',
-      image: '/images/Artworks/Nail Art/TA2.webp',
-      alt: 'Nail art by Sunil Vyas',
-    },
-    {
-      id: 'nail-2',
-      title: 'Swami Vivekanand',
-      image: '/images/Artworks/Nail Art/SwamiVivek.webp',
-      alt: 'Nail art by Sunil Vyas',
-    },
-    {
-      id: 'nail-2',
-      title: 'Mahatma Gandhi',
-      image: '/images/Artworks/Nail Art/GandhiNA.webp',
-      alt: 'Nail art by Sunil Vyas',
-    },
-  ],
-},
-{
-  id: 'plastic-art',
-  slug: 'plastic-art',
-  label: 'Plastic Art',
-  description:
-    'Creative artworks made from discarded and repurposed plastic materials, transforming everyday waste into expressive works of art.',
-  artworks: [
-    {
-      id: 'plastic-1',
-      title: 'Plastic Artwork 1',
-      image: '/images/Artworks/Plastic Art/Clean.webp',
-      alt: 'Plastic artwork by Sunil Vyas',
-    },
-    {
-      id: 'plastic-2',
-      title: 'Plastic Artwork 2',
-      image: '/images/Artworks/Plastic Art/PlasticGandhi.webp',
-      alt: 'Plastic artwork by Sunil Vyas',
-    },
-    {
-      id: 'plastic-3',
-      title: 'Plastic Artwork 2',
-      image: '/images/Artworks/Plastic Art/Dandi Yatra.webp',
-      alt: 'Plastic artwork by Sunil Vyas',
-    },
-    {
-      id: 'plastic-4',
-      title: 'Plastic Artwork 2',
-      image: '/images/Artworks/Plastic Art/LataMangeshkar.webp',
-      alt: 'Plastic artwork by Sunil Vyas',
-    },
-  ],
-},
-{
-  id: 'waste-wrapper-art',
-  slug: 'waste-wrapper-art',
-  label: 'Waste Wrapper Art',
-  description:
-    'Artworks created by transforming discarded wrappers and packaging materials into creative and visually striking compositions.',
-  artworks: [
-    {
-      id: 'wrapper-1',
-      title: 'Mahatma Gandhi',
-      image: '/images/Artworks/Waste Wrapper Art/Gandhi.webp',
-      alt: 'Waste wrapper artwork by Sunil Vyas',
-    },
-    {
-      id: 'wrapper-2',
-      title: 'Dandi Yatra',
-      image: '/images/Artworks/Waste Wrapper Art/PC1.webp',
-      alt: 'Waste wrapper artwork by Sunil Vyas',
-    },
-    {
-      id: 'wrapper-3',
-      title: 'Waste Wrapper Artwork 3',
-      image: '/images/Artworks/Waste Wrapper Art/Cleaning.jpeg',
-      alt: 'Waste wrapper artwork by Sunil Vyas',
-    },
-    {
-      id: 'wrapper-4',
-      title: 'Waste Wrapper Artwork 4',
-      image: '/images/Artworks/Waste Wrapper Art/Scene1.webp',
-      alt: 'Waste wrapper artwork by Sunil Vyas',
-    },
-    {
-      id: 'wrapper-5',
-      title: 'Waste Wrapper Artwork 5',
-      image: '/images/Artworks/Waste Wrapper Art/Woman.webp',
-      alt: 'Waste wrapper artwork by Sunil Vyas',
-    },
-    {
-      id: 'wrapper-6',
-      title: 'Buddha',
-      image: '/images/Artworks/Waste Wrapper Art/PC2.webp',
-      alt: 'Waste wrapper artwork by Sunil Vyas',
-    },
-    {
-      id: 'wrapper-7',
-      title: 'Mahatma Gandhi',
-      image: '/images/Artworks/Waste Wrapper Art/Gandhi2.webp',
-      alt: 'Waste wrapper artwork by Sunil Vyas',
-    },
-    {
-      id: 'wrapper-8',
-      title: 'Waste Wrapper Artwork 6',
-      image: '/images/Artworks/Waste Wrapper Art/WSA1.webp',
-      alt: 'Waste wrapper artwork by Sunil Vyas',
-    },
-    {
-      id: 'wrapper-9',
-      title: 'Prime Minister of India Narendra Modi',
-      image: '/images/Artworks/Waste Wrapper Art/ModiTiger.webp',
-      alt: 'Waste wrapper artwork by Sunil Vyas',
-    },
-  ],
-},
+    id: 'nail-art',
+    slug: 'nail-art',
+    label: 'Nail Art',
+    description:
+      'Intricate artworks created using nails, exploring detail, texture, patterns, and portraiture through a distinctive handmade technique.',
+    artworks: [
+      {
+        id: 'nail-1',
+        title: 'Portrait in Threads',
+        image: '/images/Artworks/Nail Art/TA2.webp',
+        alt: 'Nail art by Sunil Vyas',
+        description: "A dedicated portrait of Veer Savarkar, crafted using intricate threads works and nails, celebrating his legacy through creative craftmanship.",
+      },
+      {
+        id: 'nail-2',
+        title: 'Swami Vivekananda - The Icon of Wisdom',
+        image: '/images/Artworks/Nail Art/SwamiVivek.webp',
+        alt: 'Nail art by Sunil Vyas',
+        description: "A remarkable nail and thread art portrait honouring Swami Vivekananda's timeless teachings inspiring legacy .",
+      },
+      {
+        id: 'nail-2',
+        title: 'Mahatma Gandhi - Art of Innovation',
+        image: '/images/Artworks/Nail Art/GandhiNA.webp',
+        alt: 'Nail art by Sunil Vyas',
+        description: "A unique portrait of Mahatma Gandhi, intricately crafted using stapler pins.",
+      },
+    ],
+  },
+  {
+    id: 'plastic-art',
+    slug: 'plastic-art',
+    label: 'Plastic Art',
+    description:
+      'Creative artworks made from discarded and repurposed plastic materials, transforming everyday waste into expressive works of art.',
+    artworks: [
+      {
+        id: 'plastic-1',
+        title: 'Safai Mitra - Guardians of Cleanliness',
+        image: '/images/Artworks/Plastic Art/Clean.webp',
+        alt: 'Plastic artwork by Sunil Vyas',
+        description: "A tribute to sanitation workers, crafted from waste plastic and installed at Brilliant Convention Centre (BCC), Indore.",
+      },
+      {
+        id: 'plastic-2',
+        title: 'Mahatma Gandhi - Clean India',
+        image: '/images/Artworks/Plastic Art/PlasticGandhi.webp',
+        alt: 'Plastic artwork by Sunil Vyas',
+        description: "A tribute to Gandhiji, creatively crafted from plasttic waste, spreading the message of cleanliness and sustainability at Aerodrum Road, Indore.",
+      },
+      {
+        id: 'plastic-3',
+        title: 'Dandi March - A Tribute to Freedom',
+        image: '/images/Artworks/Plastic Art/Dandi Yatra.webp',
+        alt: 'Plastic artwork by Sunil Vyas',
+        description: "Gandhiji's historic Dandi Yatra recreated using plstic waste at Navlakha Chouraha, Indore.",
+      },
+      {
+        id: 'plastic-4',
+        title: 'The Nightingale of India - Lata Mangeshkar',
+        image: '/images/Artworks/Plastic Art/LataMangeshkar.webp',
+        alt: 'Plastic artwork by Sunil Vyas',
+        description: "A tribute to the legendary singer, crafted from recycled plastic waste at Brilliant Convention Centre (BCC), Indore.",
+      },
+    ],
+  },
+  {
+    id: 'waste-wrapper-art',
+    slug: 'waste-wrapper-art',
+    label: 'Waste Wrapper Art',
+    description:
+      'Artworks created by transforming discarded wrappers and packaging materials into creative and visually striking compositions.',
+    artworks: [
+      {
+        id: 'wrapper-1',
+        title: 'Mahatma Gandhi',
+        image: '/images/Artworks/Waste Wrapper Art/Gandhi.webp',
+        alt: 'Waste wrapper artwork by Sunil Vyas',
+      },
+      {
+        id: 'wrapper-2',
+        title: 'Dandi Yatra',
+        image: '/images/Artworks/Waste Wrapper Art/PC1.webp',
+        alt: 'Waste wrapper artwork by Sunil Vyas',
+      },
+      {
+        id: 'wrapper-3',
+        title: 'Waste Wrapper Artwork 3',
+        image: '/images/Artworks/Waste Wrapper Art/Cleaning.jpeg',
+        alt: 'Waste wrapper artwork by Sunil Vyas',
+      },
+      {
+        id: 'wrapper-4',
+        title: 'Waste Wrapper Artwork 4',
+        image: '/images/Artworks/Waste Wrapper Art/Scene1.webp',
+        alt: 'Waste wrapper artwork by Sunil Vyas',
+      },
+      {
+        id: 'wrapper-5',
+        title: 'Waste Wrapper Artwork 5',
+        image: '/images/Artworks/Waste Wrapper Art/Woman.webp',
+        alt: 'Waste wrapper artwork by Sunil Vyas',
+      },
+      {
+        id: 'wrapper-6',
+        title: 'Buddha',
+        image: '/images/Artworks/Waste Wrapper Art/PC2.webp',
+        alt: 'Waste wrapper artwork by Sunil Vyas',
+      },
+      {
+        id: 'wrapper-7',
+        title: 'Mahatma Gandhi',
+        image: '/images/Artworks/Waste Wrapper Art/Gandhi2.webp',
+        alt: 'Waste wrapper artwork by Sunil Vyas',
+      },
+      {
+        id: 'wrapper-8',
+        title: 'Waste Wrapper Artwork 6',
+        image: '/images/Artworks/Waste Wrapper Art/WSA1.webp',
+        alt: 'Waste wrapper artwork by Sunil Vyas',
+      },
+      {
+        id: 'wrapper-9',
+        title: 'Prime Minister of India Narendra Modi',
+        image: '/images/Artworks/Waste Wrapper Art/ModiTiger.webp',
+        alt: 'Waste wrapper artwork by Sunil Vyas',
+      },
+    ],
+  },
 
   {
     id: 'special-art',
