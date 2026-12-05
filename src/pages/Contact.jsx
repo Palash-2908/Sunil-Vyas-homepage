@@ -37,7 +37,7 @@ const contactDetails = [
 
 const socialLinks = [
   { icon: FiInstagram, label: 'Instagram', href: 'https://www.instagram.com/waste2art_india/' },
-  { icon: FiFacebook, label: 'Facebook', href: '#' },
+  { icon: FiFacebook, label: 'Facebook', href: 'https://www.facebook.com/share/198ig4PrGi/' },
   { icon: FiYoutube, label: 'YouTube', href: '#' },
 ];
 
